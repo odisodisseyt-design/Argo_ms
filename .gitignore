@@ -1,17 +1,19 @@
-# OS
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
 .DS_Store
-Thumbs.db
-
-# Godot
-.godot/
-.import/
-*.tmp
-
-# Builds
-/build/
-/Builds/
-/Exports/
-
-# IDE
-.vscode/
-.idea/
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+debug.keystore
+.android-preview/
