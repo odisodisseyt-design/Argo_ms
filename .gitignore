@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Godot
+.godot/
+.import/
+*.tmp
+
+# Builds
+/build/
+/Builds/
+/Exports/
+
+# IDE
+.vscode/
+.idea/
